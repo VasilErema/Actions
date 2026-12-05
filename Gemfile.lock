@@ -89,7 +89,7 @@ GEM
     nkf (0.3.0)
     prism (2.1.0)
     public_suffix (4.0.7)
-    rexml (3.4.4)
+    rexml (3.4.5)
     ruby-macho (4.1.0)
     securerandom (0.4.1)
     typhoeus (1.8.0)
