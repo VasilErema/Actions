@@ -76,7 +76,7 @@ GEM
       mutex_m
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    json (3.2.0)
+    json (3.3.0)
     logger (1.7.0)
     minitest (6.1.0)
       drb (~> 2.0)
@@ -87,7 +87,7 @@ GEM
     nap (1.1.1)
     netrc (0.11.0)
     nkf (0.3.0)
-    prism (2.2.0)
+    prism (2.3.0)
     public_suffix (4.0.7)
     rexml (3.4.7)
     ruby-macho (4.1.0)
